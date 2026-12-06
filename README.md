@@ -58,8 +58,10 @@ chima-kenneth-portfolio/
 You need [Node.js](https://nodejs.org) (version 18 or newer). In a terminal, inside this folder:
 
 ```bash
-npm install
+npm ci --include=dev
 ```
+
+Run this from a fresh checkout before building locally or deploying with the Netlify CLI. Vite is a development dependency, so it must be installed to build the site.
 
 ## 5. Run it locally
 
