@@ -1,0 +1,46 @@
+/* ===== Tablet and below ===== */
+@media (max-width: 1023px) {
+  .projects-grid .project-card-wrap { flex-basis: calc((100% - 24px) / 2); }
+}
+
+/* ===== Switch to mobile navigation ===== */
+@media (max-width: 859px) {
+  .nav-desktop { display: none; }
+  .menu-toggle { display: inline-flex; }
+}
+
+/* ===== Hero stacks: text first, portrait underneath ===== */
+@media (max-width: 799px) {
+  .hero__grid { grid-template-columns: minmax(0, 1fr); }
+  .hero__portrait { order: 2; }
+  .hero__title { max-width: 16ch; }
+  .portrait { width: min(72vw, 300px); }
+}
+
+/* ===== Phones ===== */
+@media (max-width: 639px) {
+  :root { --header-h: 64px; }
+  .logo__text { font-size: 0.85rem; }
+  .projects-grid .project-card-wrap { flex-basis: 100%; }
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form .btn { align-self: stretch; }
+  .hero__actions .btn { flex: 1 1 140px; padding-inline: 20px; }
+
+  /* The popup becomes a bottom sheet */
+  .modal-overlay { padding: 0; align-items: flex-end; }
+  .modal {
+    width: 100%;
+    max-height: 94vh;
+    max-height: 94dvh;
+    border-radius: 20px 20px 0 0;
+  }
+  .modal__header { padding: 14px 14px 14px 20px; }
+  .modal__body { padding: 20px; }
+  .site-footer__top, .site-footer__bottom { flex-direction: column; align-items: flex-start; }
+}
+
+/* ===== Very small phones (320px) ===== */
+@media (max-width: 359px) {
+  .logo__text { letter-spacing: 0.03em; font-size: 0.8rem; }
+  .btn { padding-inline: 18px; }
+}
