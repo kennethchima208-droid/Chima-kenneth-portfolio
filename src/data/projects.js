@@ -36,7 +36,7 @@ export const projects = [
     id: "my-project",                       
     title: "Focageo Technologies Ltd",
     description: "Developed a responsive website for Focageo Technology, a Lagos-based supplier of surveying, mapping and geospatial equipment. The website helps surveyors and engineers explore available equipment, view product details and request price quotations, making it easier to find the right tools for their projects.",
-    image: "public/images/projects/P1.jpeg", 
+    image: "/images/projects/P1.jpeg", 
     technologies: ["HTML", "CSS", "JavaScript", "React"],
     liveUrl: "https://focageo.com",         
     githubUrl: "",                        
@@ -46,9 +46,9 @@ export const projects = [
     id: "my-project2",                       
     title: "Focamark Geospatial",
     description: "Designed and developed a modern, responsive corporate website for Focamark Geospatial, a Lagos-based surveying and geospatial solutions company. The website showcases its professional services, including land surveying, 3D laser scanning, drone photogrammetry, Scan-to-BIM and GIS, helping potential clients understand its expertise and easily request project quotations.",
-    image: "public/images/projects/p2.jpeg", 
+    image: "/images/projects/Pic2.jpeg", 
     technologies: ["HTML", "CSS", "JavaScript", "bootstrap"],
-    liveUrl: "https:focamarkgeo.com",         
+    liveUrl: "https://focamarkgeo.com",      
     githubUrl: "",                          // "" if there is no GitHub link
     date: "",                     // YYYY-MM-DD, newest shows first
   },
